@@ -45,26 +45,24 @@ System design documents and the database schema diagram are included inside the 
 
 ## 🔗 Pages & URLs
 
-> Replace or adjust any path below if your `urls.py` uses a different prefix or parameter name.
-
 | Page / Feature | App | URL Path | Template | Access |
 | :--- | :--- | :--- | :--- | :--- |
 | **Home / Dashboard** | `home` | `/` | `templates/base/index.html` | Public |
-| **Register** | `accounts` | `/accounts/register-page/` | `templates/auth/registration.html` | Public |
+| **Register** | `accounts` | `/accounts/registration-page/` | `templates/auth/registration.html` | Public |
 | **Login** | `accounts` | `/accounts/login-page/` | `templates/auth/login.html` | Public |
 | **Logout** | `accounts` | `/accounts/logout/` | — *(redirect)* | Authenticated |
-| **User Profile** | `accounts` | `/accounts/profile/` | `templates/auth/profile.html` | Authenticated |
-| **Display Authors** | `author_app` | `/author/display/` | `templates/author/display_author.html` | Authenticated |
-| **Create Author** | `author_app` | `/author/create-author/` | `templates/author/create_author.html` | Authenticated |
-| **Update Author** | `author_app` | `/author/update-author/<id>/` | `templates/author/update_author.html` | Authenticated |
-| **Delete Author** | `author_app` | `/author/delete-author/<id>/` | — *(redirect)* | Authenticated |
-| **Display / Create Genres** | `genre_app` | `/genre/display/` | `templates/genre/display_genre.html` | Authenticated |
-| **Update Genre** | `genre_app` | `/genre/update/<id>/` | `templates/genre/update_genre.html` | Authenticated |
-| **Delete Genre** | `genre_app` | `/genre/delete/<id>/` | — *(redirect)* | Authenticated |
-| **Display / Create Books** | `book_app` | `/book/display-books/` | `templates/book/display_books.html` | Authenticated |
-| **Update Book** | `book_app` | `/book/update-book/<id>/` | `templates/book/update_books.html` | Authenticated |
-| **Delete Book** | `book_app` | `/book/delete-book/<id>/` | — *(redirect)* | Authenticated |
-| **Book Request** | `book_app` | `/book/make-a-book-request/` | `templates/book_request/bookrequest.html` | Authenticated |
+| **User Profile** | `accounts` | `/accounts/my=profile/` | `templates/auth/profile.html` | Authenticated |
+| **Display Authors** | `author_app` | `/author/author-display/` | `templates/author/display_author.html` | Authenticated |
+| **Create Author** | `author_app` | `/author/create_author/` | `templates/author/create_author.html` | Authenticated |
+| **Update Author** | `author_app` | `/author/update_author/<int:author_id>/` | `templates/author/update_author.html` | Authenticated |
+| **Delete Author** | `author_app` | `/author/delete_author/<int:author_id>/` | — *(redirect)* | Authenticated |
+| **Display / Create Genres** | `genre_app` | `/genre/display_genre/` | `templates/genre/display_genre.html` | Authenticated |
+| **Update Genre** | `genre_app` | `/genre/update_genre/<str:update_id>/` | `templates/genre/update_genre.html` | Authenticated |
+| **Delete Genre** | `genre_app` | `/genre/delete_genre/<str:delete_id>/` | — *(redirect)* | Authenticated |
+| **Display / Create Books** | `book_app` | `/book/view-books/` | `templates/book/display_books.html` | Authenticated |
+| **Update Book** | `book_app` | `/book/update-books/<str:update_id>` | `templates/book/update_books.html` | Authenticated |
+| **Delete Book** | `book_app` | `/book/delete-books/<str:book_id>/` | — *(redirect)* | Authenticated |
+| **Book Request** | `book_app` | `/book/make-book-request/` | `templates/book_request/bookrequest.html` | Authenticated |
 | **Django Admin** | `admin` | `/admin/` | Built-in Admin UI | Superuser |
 
 ---
